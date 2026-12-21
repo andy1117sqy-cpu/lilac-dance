@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "pass": false,
+  "garment": "High rise yoke",
+  "samples": 15,
+  "failed_count": 15,
+  "failures": [
+    {
+      "frame": 1,
+      "covered_verts": 160,
+      "poke_verts": 69,
+      "poke_max_m": 0.0354
+    },
+    {
+      "frame": 87,
+      "covered_verts": 161,
+      "poke_verts": 69,
+      "poke_max_m": 0.03739
+    },
+    {
+      "frame": 219,
+      "covered_verts": 162,
+      "poke_verts": 65,
+      "poke_max_m": 0.09744
+    },
+    {
+      "frame": 224,
+      "covered_verts": 166,
+      "poke_verts": 64,
+      "poke_max_m": 0.09652
+    },
+    {
+      "frame": 230,
+      "covered_verts": 167,
+      "poke_verts": 66,
+      "poke_max_m": 0.09842
+    },
+    {
+      "frame": 241,
+      "covered_verts": 165,
+      "poke_verts": 66,
+      "poke_max_m": 0.09983
+    },
+    {
+      "frame": 244,
+      "covered_verts": 161,
+      "poke_verts": 69,
+      "poke_max_m": 0.0378
+    },
+    {
+      "frame": 305,
+      "covered_verts": 156,
+      "poke_verts": 60,
+      "poke_max_m": 0.0446
+    },
+    {
+      "frame": 441,
+      "covered_verts": 161,
+      "poke_verts": 73,
+      "poke_max_m": 0.03767
+    },
+    {
+      "frame": 450,
+      "covered_verts": 163,
+      "poke_verts": 70,
+      "poke_max_m": 0.03636
+    },
+    {
+      "frame": 454,
+      "covered_verts": 158,
+      "poke_verts": 54,
+      "poke_max_m": 0.0977
+    },
+    {
+      "frame": 456,
+      "covered_verts": 161,
+      "poke_verts": 55,
+      "poke_max_m": 0.08806
+    },
+    {
+      "frame": 459,
+      "covered_verts": 159,
+      "poke_verts": 58,
+      "poke_max_m": 0.08777
+    },
+    {
+      "frame": 470,
+      "covered_verts": 159,
+      "poke_verts": 58,
+      "poke_max_m": 0.08844
+    },
+    {
+      "frame": 495,
+      "covered_verts": 159,
+      "poke_verts": 58,
+      "poke_max_m": 0.08823
+    }
+  ],
+  "worst": {
+    "frame": 441,
+    "covered_verts": 161,
+    "poke_verts": 73,
+    "poke_max_m": 0.03767
+  }
+}

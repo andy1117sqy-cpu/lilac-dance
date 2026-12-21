@@ -1,0 +1,6 @@
+file 'preview/oldoblique-231.png'
+file 'preview/newoblique-231.png'
+file 'preview/oldstraight-457.png'
+file 'preview/newstraight-457.png'
+file 'preview/oldoblique-473.png'
+file 'preview/newoblique-473.png'

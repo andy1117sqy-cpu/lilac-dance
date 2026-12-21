@@ -1,0 +1,84 @@
+{
+  "ok": true,
+  "pass": false,
+  "errors": [
+    "floating/detached part in body (2503 verts at [-0.006, -0.11, 1.401])"
+  ],
+  "warnings": [
+    "body: 5 zero-area UV faces",
+    "body: ~99.79% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+    "High rise yoke: no UV map"
+  ],
+  "skipped": [],
+  "ground_z": 0.0003,
+  "zfighting": [],
+  "floating": [
+    {
+      "object": "body",
+      "island_verts": 2503,
+      "center": [
+        -0.006,
+        -0.11,
+        1.401
+      ]
+    }
+  ],
+  "back_to_back": [],
+  "enclosed": [],
+  "objects": {
+    "body": {
+      "verts": 4191,
+      "faces": 4305,
+      "tris": 8242,
+      "ngons": 36,
+      "boundary_edges": 138,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 2,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 8,
+      "unweighted_verts": 0,
+      "verts_over_4_influences": 0,
+      "uv_maps": 1,
+      "uv_oob_pct": 12.84,
+      "uv_zero_area_faces": 5,
+      "uv_overlap_pct": 99.79,
+      "uv_coverage_pct": 14.4
+    },
+    "High rise yoke": {
+      "verts": 3200,
+      "faces": 3200,
+      "tris": 6400,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "unweighted_verts": 0,
+      "verts_over_4_influences": 0,
+      "uv_maps": 0
+    }
+  }
+}

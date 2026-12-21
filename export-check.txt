@@ -1,0 +1,4 @@
+[{'codec_name': 'h264', 'width': 1080, 'height': 1728, 'r_frame_rate': '30/1', 'start_time': '0.000000', 'duration': '16.500000', 'nb_frames': '495'}, {'codec_name': 'aac', 'r_frame_rate': '0/0', 'start_time': '0.000000', 'duration': '16.500000', 'nb_frames': '775'}]
+frame count 495 max PTS error 3.3333333604446125e-07
+decoded 495 exit 0 max warm boundary pixel count 21
+highest mean change [(16.639, 458), (16.342, 459), (15.871, 457), (15.207, 456), (14.808, 455), (14.441, 460), (14.441, 454), (13.021, 442), (12.852, 441), (12.174, 440), (12.124, 439), (12.106, 453)] lowest [(1.182, 157), (2.05, 203), (2.061, 156)]

@@ -1,0 +1,3 @@
+$f="fontfile='C\:/Windows/Fonts/segoeuib.ttf'"
+$filter="[0:v]scale=480:768,setsar=1[l];[1:v]scale=480:768,setsar=1[r];[l][r]hstack=inputs=2,pad=960:832:0:64:color=0x11152f,drawbox=x=479:y=0:w=2:h=832:color=0x38395c:t=fill,drawtext=${f}:text='01   ORIGINAL':x=28:y=19:fontsize=22:fontcolor=0xc5c9e8,drawtext=${f}:text='02   REVISED SKIRT':x=508:y=19:fontsize=22:fontcolor=0xc2f7ee[v]"
+ffmpeg -loglevel error -i ../review/lilac-dragon-dance.mp4 -i lilac-dragon-skirt-v2.mp4 -filter_complex $filter -map '[v]' -an -c:v libx264 -crf 18 -preset fast -pix_fmt yuv420p -movflags +faststart lilac-dragon-skirt-comparison.mp4

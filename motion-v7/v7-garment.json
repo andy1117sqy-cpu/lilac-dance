@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "pass": false,
+  "garment": "skirt",
+  "samples": 15,
+  "failed_count": 5,
+  "failures": [
+    {
+      "frame": 230,
+      "covered_verts": 382,
+      "poke_verts": 1,
+      "poke_max_m": 0.09735
+    },
+    {
+      "frame": 456,
+      "covered_verts": 519,
+      "poke_verts": 47,
+      "poke_max_m": 0.09928
+    },
+    {
+      "frame": 459,
+      "covered_verts": 521,
+      "poke_verts": 16,
+      "poke_max_m": 0.09922
+    },
+    {
+      "frame": 470,
+      "covered_verts": 477,
+      "poke_verts": 13,
+      "poke_max_m": 0.09944
+    },
+    {
+      "frame": 495,
+      "covered_verts": 471,
+      "poke_verts": 12,
+      "poke_max_m": 0.09995
+    }
+  ],
+  "worst": {
+    "frame": 456,
+    "covered_verts": 519,
+    "poke_verts": 47,
+    "poke_max_m": 0.09928
+  }
+}

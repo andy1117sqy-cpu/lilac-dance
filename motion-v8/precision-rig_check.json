@@ -1,0 +1,135 @@
+{
+  "ok": true,
+  "pass": true,
+  "errors": [],
+  "warnings": [
+    "asymmetric bone roll vs mirror: ['Hip_L', 'Knee_L', 'Ankle_L', 'Toes_L', 'Scapula_L', 'Shoulder_L', 'Elbow_L', 'Wrist_L', 'IndexFinger1_L', 'IndexFinger2_L'] (recalc roll / symmetrize)"
+  ],
+  "bones": 69,
+  "deform_bones": 69,
+  "profile": {},
+  "skin": {
+    "body": {
+      "verts": 4191,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 1
+    },
+    "body_outline": {
+      "verts": 4191,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 1
+    },
+    "High rise yoke": {
+      "verts": 1600,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 67
+    },
+    "Neck band": {
+      "verts": 256,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 68
+    },
+    "Bow knot": {
+      "verts": 260,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 63
+    },
+    "Folded bow": {
+      "verts": 120,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 63
+    },
+    "Folded bow.001": {
+      "verts": 120,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 63
+    },
+    "Ribbon tail": {
+      "verts": 161,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 62
+    },
+    "Ribbon tail.001": {
+      "verts": 161,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 61
+    },
+    "Point collar": {
+      "verts": 252,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 62
+    },
+    "Point collar.001": {
+      "verts": 252,
+      "unweighted": 0,
+      "over_4": 0,
+      "not_normalized": 0,
+      "weights_on_root": 0,
+      "weights_on_nondeform": 0,
+      "groups_without_bone": [],
+      "asymmetric_verts_sampled": 0,
+      "deform_bones_without_group": 62
+    }
+  },
+  "fixed": false
+}

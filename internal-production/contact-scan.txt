@@ -1,0 +1,19 @@
+00:02.000  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\lilac-dance\review\lilac-dragon-dance.blend"
+L 34 [ 3.19217332e-02 -1.26598477e-01 -9.87112890e-06] [0.10878376 0.06203633 0.00790685]
+R 34 [-1.08783759e-01 -1.26598477e-01 -9.87112890e-06] [-0.03192173  0.06203633  0.00790685]
+Both soles over 10 mm: [(56, 62), (161, 166), (388, 400), (441, 450)]
+min Z 4 -0.00017305125948041677 raised [(56, 62), (161, 166), (388, 400), (441, 450)]
+min Z 7 -0.0001729719078866765 raised [(56, 62), (161, 166), (216, 253), (388, 400), (441, 450)]
+1 51 max distance from first xy cm / max lowest z cm [(3.67, -0.02), (3.67, -0.02)] hip excursion cm 3.4
+65 158 max distance from first xy cm / max lowest z cm [(11.84, -0.02), (11.84, -0.02)] hip excursion cm 3.4
+169 214 max distance from first xy cm / max lowest z cm [(0.68, -0.02), (0.68, -0.02)] hip excursion cm 3.4
+221 243 max distance from first xy cm / max lowest z cm [(1.41, -0.02), (2.86, 40.43)] hip excursion cm 3.4
+246 264 max distance from first xy cm / max lowest z cm [(5.77, -0.02), (8.63, 31.55)] hip excursion cm 3.4
+271 290 max distance from first xy cm / max lowest z cm [(11.62, -0.02), (13.06, -0.02)] hip excursion cm 4.4
+291 330 max distance from first xy cm / max lowest z cm [(15.02, -0.02), (11.73, -0.02)] hip excursion cm 3.9
+340 380 max distance from first xy cm / max lowest z cm [(2.15, -0.02), (2.15, -0.02)] hip excursion cm 11.5
+403 433 max distance from first xy cm / max lowest z cm [(11.41, 0.02), (11.37, 0.02)] hip excursion cm 5.2
+465 495 max distance from first xy cm / max lowest z cm [(0.0, -0.02), (0.0, -0.02)] hip excursion cm 3.4
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

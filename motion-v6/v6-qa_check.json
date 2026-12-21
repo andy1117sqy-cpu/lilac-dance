@@ -1,0 +1,94 @@
+{
+  "ok": true,
+  "pass": false,
+  "errors": [
+    "floating/detached part in body (2503 verts at [-0.006, -0.11, 1.401])",
+    "floating/detached part in skirt (12480 verts at [0.013, 0.049, 0.771])"
+  ],
+  "warnings": [
+    "body: 7 zero-area UV faces",
+    "body: ~99.79% UV overlap (ok only if mirrored/stacked on purpose; bakes break)",
+    "skirt: no UV map"
+  ],
+  "skipped": [],
+  "ground_z": 0.0003,
+  "zfighting": [],
+  "floating": [
+    {
+      "object": "body",
+      "island_verts": 2503,
+      "center": [
+        -0.006,
+        -0.11,
+        1.401
+      ]
+    },
+    {
+      "object": "skirt",
+      "island_verts": 12480,
+      "center": [
+        0.013,
+        0.049,
+        0.771
+      ]
+    }
+  ],
+  "back_to_back": [],
+  "enclosed": [],
+  "objects": {
+    "body": {
+      "verts": 3895,
+      "faces": 4009,
+      "tris": 7650,
+      "ngons": 0,
+      "boundary_edges": 138,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 2,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 4,
+      "unweighted_verts": 0,
+      "verts_over_4_influences": 0,
+      "uv_maps": 1,
+      "uv_oob_pct": 11.16,
+      "uv_zero_area_faces": 7,
+      "uv_overlap_pct": 99.79,
+      "uv_coverage_pct": 14.4
+    },
+    "skirt": {
+      "verts": 12480,
+      "faces": 12480,
+      "tris": 24960,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1,
+      "unweighted_verts": 0,
+      "verts_over_4_influences": 0,
+      "uv_maps": 0
+    }
+  }
+}

@@ -1,0 +1,106 @@
+1|L index high, R extended down lens|both close, centred|front, R foreshortened
+5|L arcs out, R unfolds|both close|front
+9|R open sharp out, L stop palm|double support|square
+11|R arcs up, L descends|double support|front
+14|R open up, L folds low|double support|small tilt
+18|R arch over head, L under chin|double support|chin against fingers
+25|R rounds crown, L cheek|double support|soft head turn
+33|hold frame around face|both pivot toward screen left, knees compress|hip right, head left
+43|R crown L chin held|settle both|cheek occlusion
+54|R palm out L high|L supports, R opens|unwind
+56|R thrust L curl|R catches, L steps|shift right
+61|R fist high L collar|R support then L widens|fist near chin
+64|R collar L ear|both planted|neck overlap
+66|R fist L fist|wide|tilt left
+69|R wrist flips L high|wide|return
+74|R collar L ear|R weighted|chin
+76|R snap up L ear|wide|R shoulder leads
+81|R sweeps low L high|R weighted|lean screen left
+86|R low L eye cover|R loaded L long|forearm over eyes
+94|R low L finger near cheek|same|face occlusion
+99|R low L shades again|same|head behind wrist
+106|R down L fist|transfer to L|uncover
+111|R fist L fist|wide|tilt right
+114|R high L collar|L loaded|overlap
+116|R collar L high|L loaded|face
+119|R high L collar|both|reverse
+121|both fists|wide|front
+124|R high L wrist down|L loaded|turn
+126|R collar L high|L loaded|cheek
+129|R high L folded|wide|front
+131|R palm up L low|both|quarter
+134|R points toward lens L open low|L loaded|foreshortened
+139|R brow L low|L loaded R long|eye occlusion
+145|R lifts off brow L low|both|blink
+149|R open by cheek L low|both|face
+151|R brow L low|both|eye occlusion
+158|R lowers L low|deep bilateral dip|forward
+161|R turns palm L releases|R holds then L closes|front
+164|R low L flick|L supports R closes|head left
+168|R low L bent|feet meet|front
+171|R low L wrist droop|both close|rising
+175|R low L tall index|both close|up
+183|R low L index arcs|both|head dips
+186|R low L index forehead|both|finger over face
+190|R low L lens|knees bend|forearm hidden
+196|R low L sweeps across|both|left hand across chest
+201|R low L rotates|both|dip
+206|R low L recoils|both|rise
+209|R low L points down|both|chin tuck
+213|R low L draws in|weight onto L|turn positive
+216|R trailing L chin|R heel rise L plant|profile
+219|R trailing L chin|R knee up L planted|knee overlaps standing
+223|R trailing L cheek|R folds across L, L support|head tilted
+226|R trailing L chin|L planted R suspended|look down
+234|R trailing L cheek|support pulse|cheek occlusion
+240|R trailing L cheek|L planted R prepares descent|uncoil
+244|R releases L across face|R toe returns, L planted|feet overlap
+248|R low L at eye|R steps out L planted|head turn
+255|R sweeps front L face|asymmetric bent|turn back
+258|R catches L across|R supports|hands overlap
+260|R collar L low|R plants L draws in|snap
+268|R wrist outward L low|R supports L toe|head dips
+269|R palm up L trail|L lifts briefly|turn
+271|R palm up L low|L steps|rise
+273|R salute L low|L catches R heel soft|lean right
+283|R releases L reaches|both|turn left
+285|R points L scoops|R toe opens|weight R
+288|R lifted L palm up|R planted L sweeps inward|wrist overlap
+293|R vertical L horizontal|L heel raised R planted|profile left
+300|both fan open|R support L toe|hands overlap
+303|fan rises|R support L toe, knees pulse|look up
+311|fan holds|R anchored L toe|deep profile
+319|fan lowers|bent knees|face framed
+326|fan folds|L toe|hands overlap
+330|arms cross|R anchor L lowers|crossing
+334|elbows spread|feet settle|turn front
+338|hands near ears|both planted|hair occlusion
+341|wrists over head|feet near|rise
+344|flick overhead|both|tilt
+346|palms forward|prepare dip|front
+349|palms down and out|both compress|head lowers
+353|jazz hands by skirt|both deep|forward
+364|hands collect|knees in|hands overlap
+368|R over L cross|feet near hip shifts left|wrists overlap
+379|release cross|both|chin
+381|R palm up L chin|L planted R opens|head tilt
+386|R points down L chin|L planted R toe|wrist
+389|R flick L chin|R lands L support|chin
+393|R point up L chin|weight R|tilt
+400|R point L cheek|R support|finger near eye
+406|R point L spreads|R planted L steps out|front
+410|R point L fist|wide|sway
+416|double index|wide|turn
+423|double index|L loaded|head tilt
+430|hands sweep waist|both|crossing
+433|hands low|load knees|anticipate
+436|double sweep out|both takeoff|rise
+439|R horizontal L diagonal|both air|launch
+443|V open|air feet draw in|front
+446|V open|air yaw right|drift
+450|R descends L high|land both|absorb
+453|R forward L overhead|R supports L folds|turn
+455|R to knee L brow|low staggered crouch|knees overlap
+458|R hangs L eye|settle low|tilt
+461|R hangs L eye|hold|eye occlusion
+468|R knee L eye|still|finish

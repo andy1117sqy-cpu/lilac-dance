@@ -1,0 +1,5 @@
+00:04.078  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\lilac-dance\motion-v7\lilac-dragon-shorts-v7-tailored.blend"
+[('Main', '', 0.9458), ('Root_M', 'Main', 0.0781), ('Hip_R', 'Root_M', 0.4085), ('HipPart1_R', 'Hip_R', 0.05), ('Knee_R', 'Hip_R', 0.4237), ('Ankle_R', 'Knee_R', 0.1453), ('Toes_R', 'Ankle_R', 0.05), ('Spine1_M', 'Root_M', 0.0781), ('Spine2_M', 'Spine1_M', 0.0781), ('Chest_M', 'Spine2_M', 0.1577), ('breast_R', 'Chest_M', 0.0389), ('breastM_R', 'breast_R', 0.0389), ('Neck_M', 'Chest_M', 0.0757), ('Head_M', 'Neck_M', 0.16), ('Scapula_R', 'Chest_M', 0.0857), ('Shoulder_R', 'Scapula_R', 0.2278), ('Elbow_R', 'Shoulder_R', 0.191), ('ElbowPart1_R', 'Elbow_R', 0.05), ('Wrist_R', 'Elbow_R', 0.076), ('Forearm25_R', 'Elbow_R', 0.0262), ('Forearm75_R', 'Elbow_R', 0.0262), ('ForearmRoll_R', 'Elbow_R', 0.0262), ('ShoulderPart1_R', 'Shoulder_R', 0.05)]
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit
